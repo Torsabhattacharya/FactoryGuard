@@ -16,10 +16,25 @@ End-to-end predictive maintenance system using LSTM deep learning to detect mach
 3-axis vibration @ 6400 Hz
 Classes: 🟢 Normal (E) | 🟡 Warning (B) | 🔴 Alert (S)
 
-📁 Structure
-text
-FactoryGuard/
-├── app.py              # Main dashboard
-├── database.py         # SQLite manager
-├── requirements.txt    # Dependencies
-└── data/               # 48 CSV files
+FACTORYGUARD/
+│
+├── 📁 .vscode/                  # VS Code settings (optional)
+├── 📁 __pycache__/              # Python cache (gitignored)
+├── 📁 data/                      # Dataset folder
+│   └── 📁 ssfd_raw/              # 48 CSV files (E-1.csv, B-1.csv, S-1.csv...)
+│
+├── 📁 models/                     # Trained models (gitignored)
+│   ├── factoryguard_lstm_model.h5
+│   └── label_encoder.pkl
+│
+├── 📄 .env                        # API keys (DO NOT SHARE)
+├── 📄 .gitignore                  # Git ignore rules
+├── 📄 app.py                      # Main Streamlit dashboard
+├── 📄 database.py                 # SQLite database manager
+├── 📄 factoryguard.db              # SQLite database file
+├── 📄 FactoryGuard.ipynb           # Jupyter notebook for development
+├── 📄 hyperparameter_tuning.py     # Model tuning utilities
+├── 📄 knowledge_base.txt           # Maintenance knowledge base
+├── 📄 README.md                    # Project documentation
+├── 📄 requirements.txt              # Python dependencies
+└── 📄 visualization.py              # Advanced plotting functions
