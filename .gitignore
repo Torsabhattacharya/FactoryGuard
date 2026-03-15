@@ -1,0 +1,33 @@
+# Environment files
+.env
+.streamlit/secrets.toml
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+.history/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Models (large files)
+models/*.h5
+models/*.pkl
+chroma_db/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db

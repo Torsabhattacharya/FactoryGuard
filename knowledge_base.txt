@@ -1,0 +1,41 @@
+# Factory Maintenance Knowledge Base
+
+## Bearing Failures
+- Symptom: Increased vibration, especially at high frequencies
+- Causes: Lack of lubrication, misalignment, overloading, fatigue
+- Recommended Action: 
+  * If vibration > 8 mm/s: Inspect within 24 hours
+  * If vibration > 12 mm/s: Immediate shutdown required
+  * Check lubrication levels and replenish if low
+  * Check for misalignment using laser alignment tool
+
+## Motor Failures
+- Symptom: High temperature, unusual noise, current spikes
+- Causes: Winding insulation failure, bearing seizure, voltage imbalance
+- Recommended Action:
+  * Temperature > 90°C: Reduce load and check cooling
+  * Temperature > 100°C: Shutdown and inspect windings
+  * Check power quality and voltage balance
+
+## Vibration Analysis Guidelines
+- Normal (E): 0-3 mm/s - Continue normal operation
+- Warning (B): 3-8 mm/s - Schedule inspection within 48 hours
+- Alert (S): >8 mm/s - Immediate inspection required
+
+## Predictive Maintenance Schedule
+- Daily: Visual inspection, temperature check
+- Weekly: Vibration measurement, lubrication check
+- Monthly: Detailed vibration analysis, alignment check
+- Quarterly: Bearing condition monitoring, thermal imaging
+
+## Common Failure Patterns
+1. Bearing wear: Increasing broadband vibration, especially in high frequencies
+2. Misalignment: High 1x and 2x RPM vibration, axial vibration
+3. Unbalance: High 1x RPM vibration, consistent amplitude
+4. Looseness: Multiple harmonics, non-synchronous vibrations
+
+## Safety Guidelines
+- Always lockout/tagout before maintenance
+- Use appropriate PPE (hearing protection, safety glasses)
+- Follow manufacturer specifications for lubrication
+- Document all maintenance activities
